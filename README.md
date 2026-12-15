@@ -21,6 +21,4 @@ My internship Task 1
 -> Final cleaned dataset
   
 
-NumPy
 
-Google Colab
