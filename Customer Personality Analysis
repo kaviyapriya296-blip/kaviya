@@ -1,2 +1,21 @@
-Customer Personality analysis 
-To develop the project tool in Google Colab.
+PROJECT TITLE :   CUSTOMER PERSONALITY ANALYSIS
+---------------------------------------------
+To develop this project to use the tool in Google Colab.
+
+1.Project Overview  :
+
+Customer Personality Analysis is a Data Analytics project that analyzes customer demographics, purchasing behavior, spending patterns, and marketing campaign performance.
+The main objective is to understand customer preferences and identify valuable customer segments to help businesses improve their marketing strategies and increase sales.
+
+2. Problem Statement:
+
+Businesses have different types of customers with different purchasing behaviors. Without proper analysis, it is difficult to understand customer preferences, identify high-value customers, and evaluate marketing campaign performance.
+This project analyzes customer data to generate meaningful business insights.
+
+3. Dataset Description:
+
+- Dataset: Marketing Campaign
+- Total Records: 2,240 customers
+- Total Columns: 29
+- File Format: CSV
+- Tool: Python, Pandas, Power BI,Google Colab
